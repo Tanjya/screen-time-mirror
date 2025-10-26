@@ -1,759 +1,858 @@
 [
   {
     "id": "1",
-    "date": "2025-09-26T08:54:00.000Z",
+    "date": "2025-09-26T07:34:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 39,
-    "likes": 161,
-    "comments": 18,
-    "views": 2457,
+    "durationMinutes": 41,
+    "likes": 344,
+    "comments": 63,
+    "views": 3403,
     "hashtags": [
-      "#makeup",
-      "#ootd"
-    ]
+      "#coding",
+      "#makeup"
+    ],
+    "mood": 3,
+    "productivity": 2
   },
   {
     "id": "2",
-    "date": "2025-09-26T17:03:00.000Z",
+    "date": "2025-09-26T10:39:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 34,
-    "likes": 289,
-    "comments": 53,
-    "views": 3400,
+    "durationMinutes": 17,
+    "likes": 75,
+    "comments": 8,
+    "views": 1241,
     "hashtags": [
-      "#makeup"
-    ]
-  },
-  {
-    "id": "3",
-    "date": "2025-09-26T18:07:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 14,
-    "likes": 78,
-    "comments": 14,
-    "views": 798,
-    "hashtags": [
-      "#tech",
-      "#fitness",
-      "#fyp"
-    ]
+      "#tech"
+    ],
+    "mood": 5,
+    "productivity": 4
   },
   {
     "id": "4",
-    "date": "2025-09-27T19:23:00.000Z",
+    "date": "2025-09-27T13:14:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 16,
-    "likes": 132,
-    "comments": 10,
-    "views": 1600,
-    "hashtags": []
+    "durationMinutes": 13,
+    "likes": 103,
+    "comments": 8,
+    "views": 858,
+    "hashtags": [],
+    "mood": 3,
+    "productivity": 4
   },
   {
     "id": "5",
-    "date": "2025-09-28T14:11:00.000Z",
+    "date": "2025-09-27T17:18:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 33,
-    "likes": 184,
-    "comments": 11,
-    "views": 2574,
+    "durationMinutes": 32,
+    "likes": 172,
+    "comments": 19,
+    "views": 1984,
     "hashtags": [
-      "#ootd",
-      "#food",
-      "#fitness"
-    ]
+      "#tech"
+    ],
+    "mood": 3,
+    "productivity": 5
   },
   {
-    "id": "8",
-    "date": "2025-09-29T08:16:00.000Z",
+    "id": "3",
+    "date": "2025-09-27T19:16:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 39,
-    "likes": 322,
-    "comments": 39,
-    "views": 3822,
-    "hashtags": []
-  },
-  {
-    "id": "7",
-    "date": "2025-09-29T09:23:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 28,
-    "likes": 368,
-    "comments": 46,
-    "views": 2772,
-    "hashtags": []
+    "durationMinutes": 13,
+    "likes": 164,
+    "comments": 27,
+    "views": 1183,
+    "hashtags": [],
+    "mood": 5,
+    "productivity": 3
   },
   {
     "id": "6",
-    "date": "2025-09-29T17:11:00.000Z",
+    "date": "2025-09-28T12:47:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 24,
-    "likes": 183,
-    "comments": 25,
-    "views": 1992,
+    "durationMinutes": 31,
+    "likes": 141,
+    "comments": 9,
+    "views": 1612,
     "hashtags": [
-      "#music",
-      "#ootd"
-    ]
+      "#study"
+    ],
+    "mood": 2,
+    "productivity": 4
   },
   {
     "id": "9",
-    "date": "2025-09-30T17:01:00.000Z",
+    "date": "2025-09-29T17:55:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 15,
-    "likes": 98,
-    "comments": 7,
-    "views": 1155,
-    "hashtags": [
-      "#fitness",
-      "#travel",
-      "#music"
-    ]
+    "durationMinutes": 19,
+    "likes": 72,
+    "comments": 11,
+    "views": 1178,
+    "hashtags": [],
+    "mood": 3,
+    "productivity": 5
   },
   {
-    "id": "10",
-    "date": "2025-09-30T19:34:00.000Z",
+    "id": "8",
+    "date": "2025-09-29T18:24:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 11,
-    "likes": 51,
-    "comments": 8,
-    "views": 693,
+    "durationMinutes": 41,
+    "likes": 418,
+    "comments": 41,
+    "views": 3362,
     "hashtags": [
-      "#fashion",
-      "#coding",
-      "#react"
-    ]
+      "#fitness",
+      "#study",
+      "#tech"
+    ],
+    "mood": 3,
+    "productivity": 4
+  },
+  {
+    "id": "7",
+    "date": "2025-09-29T20:25:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 40,
+    "likes": 434,
+    "comments": 86,
+    "views": 3120,
+    "hashtags": [],
+    "mood": 3,
+    "productivity": 3
   },
   {
     "id": "11",
-    "date": "2025-10-01T21:25:00.000Z",
+    "date": "2025-09-30T19:16:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 36,
-    "likes": 341,
-    "comments": 49,
-    "views": 2844,
-    "hashtags": [
-      "#react"
-    ]
+    "durationMinutes": 43,
+    "likes": 248,
+    "comments": 31,
+    "views": 4042,
+    "hashtags": [],
+    "mood": 2,
+    "productivity": 3
   },
   {
-    "id": "13",
-    "date": "2025-10-02T19:04:00.000Z",
+    "id": "10",
+    "date": "2025-09-30T19:48:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 40,
-    "likes": 169,
-    "comments": 23,
-    "views": 2280,
+    "durationMinutes": 43,
+    "likes": 224,
+    "comments": 36,
+    "views": 2967,
     "hashtags": [
-      "#coding"
-    ]
+      "#music",
+      "#fitness"
+    ],
+    "mood": 4,
+    "productivity": 4
   },
   {
     "id": "12",
-    "date": "2025-10-02T19:13:00.000Z",
+    "date": "2025-09-30T22:23:00.000Z",
     "platform": "TikTok",
     "durationMinutes": 34,
-    "likes": 287,
-    "comments": 57,
-    "views": 2686,
+    "likes": 407,
+    "comments": 51,
+    "views": 3128,
     "hashtags": [
-      "#music",
-      "#makeup"
-    ]
+      "#makeup",
+      "#tech"
+    ],
+    "mood": 4,
+    "productivity": 3
   },
   {
-    "id": "14",
-    "date": "2025-10-02T19:32:00.000Z",
+    "id": "13",
+    "date": "2025-10-01T13:58:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 14,
-    "likes": 152,
-    "comments": 9,
-    "views": 1372,
-    "hashtags": [
-      "#food"
-    ]
-  },
-  {
-    "id": "16",
-    "date": "2025-10-03T10:09:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 24,
-    "likes": 233,
-    "comments": 21,
-    "views": 2184,
-    "hashtags": [
-      "#makeup"
-    ]
-  },
-  {
-    "id": "15",
-    "date": "2025-10-03T22:27:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 19,
-    "likes": 237,
-    "comments": 36,
-    "views": 1691,
-    "hashtags": [
-      "#food"
-    ]
-  },
-  {
-    "id": "17",
-    "date": "2025-10-04T13:49:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 31,
-    "likes": 167,
-    "comments": 31,
-    "views": 1829,
-    "hashtags": [
-      "#travel",
-      "#fashion",
-      "#fyp"
-    ]
-  },
-  {
-    "id": "19",
-    "date": "2025-10-04T19:35:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 36,
-    "likes": 141,
-    "comments": 19,
-    "views": 2124,
-    "hashtags": []
-  },
-  {
-    "id": "18",
-    "date": "2025-10-04T21:24:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 32,
-    "likes": 195,
-    "comments": 26,
-    "views": 1952,
-    "hashtags": []
-  },
-  {
-    "id": "21",
-    "date": "2025-10-05T14:14:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 30,
-    "likes": 259,
-    "comments": 33,
-    "views": 2310,
-    "hashtags": [
-      "#music"
-    ]
-  },
-  {
-    "id": "22",
-    "date": "2025-10-05T16:46:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 15,
-    "likes": 137,
-    "comments": 25,
-    "views": 1260,
-    "hashtags": [
-      "#study"
-    ]
-  },
-  {
-    "id": "20",
-    "date": "2025-10-05T21:52:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 19,
-    "likes": 196,
-    "comments": 21,
-    "views": 1824,
-    "hashtags": [
-      "#coding",
-      "#fyp"
-    ]
-  },
-  {
-    "id": "23",
-    "date": "2025-10-06T17:55:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 31,
-    "likes": 107,
-    "comments": 12,
-    "views": 1674,
-    "hashtags": []
-  },
-  {
-    "id": "24",
-    "date": "2025-10-07T10:53:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 42,
-    "likes": 347,
-    "comments": 61,
-    "views": 2814,
+    "durationMinutes": 34,
+    "likes": 283,
+    "comments": 41,
+    "views": 3230,
     "hashtags": [
       "#makeup",
       "#study",
-      "#fyp"
-    ]
+      "#food"
+    ],
+    "mood": 3,
+    "productivity": 3
   },
   {
-    "id": "26",
-    "date": "2025-10-08T13:34:00.000Z",
+    "id": "14",
+    "date": "2025-10-02T21:42:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 17,
-    "likes": 140,
-    "comments": 15,
-    "views": 1309,
-    "hashtags": []
-  },
-  {
-    "id": "27",
-    "date": "2025-10-08T16:50:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 40,
-    "likes": 547,
-    "comments": 100,
-    "views": 4000,
+    "durationMinutes": 36,
+    "likes": 141,
+    "comments": 7,
+    "views": 1980,
     "hashtags": [
-      "#travel",
+      "#tech"
+    ],
+    "mood": 3,
+    "productivity": 3
+  },
+  {
+    "id": "16",
+    "date": "2025-10-03T17:48:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 30,
+    "likes": 169,
+    "comments": 17,
+    "views": 2370,
+    "hashtags": [],
+    "mood": 4,
+    "productivity": 3
+  },
+  {
+    "id": "15",
+    "date": "2025-10-03T21:14:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 42,
+    "likes": 266,
+    "comments": 26,
+    "views": 3654,
+    "hashtags": [
       "#fitness",
+      "#tech"
+    ],
+    "mood": 2,
+    "productivity": 2
+  },
+  {
+    "id": "17",
+    "date": "2025-10-04T18:40:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 12,
+    "likes": 78,
+    "comments": 7,
+    "views": 648,
+    "hashtags": [],
+    "mood": 4,
+    "productivity": 5
+  },
+  {
+    "id": "18",
+    "date": "2025-10-05T18:42:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 24,
+    "likes": 193,
+    "comments": 14,
+    "views": 1944,
+    "hashtags": [
+      "#react"
+    ],
+    "mood": 4,
+    "productivity": 4
+  },
+  {
+    "id": "19",
+    "date": "2025-10-05T19:36:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 23,
+    "likes": 131,
+    "comments": 19,
+    "views": 1196,
+    "hashtags": [
+      "#coding",
+      "#ootd"
+    ],
+    "mood": 3,
+    "productivity": 4
+  },
+  {
+    "id": "20",
+    "date": "2025-10-05T19:38:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 39,
+    "likes": 331,
+    "comments": 34,
+    "views": 3393,
+    "hashtags": [
+      "#tech",
+      "#fyp"
+    ],
+    "mood": 4,
+    "productivity": 3
+  },
+  {
+    "id": "21",
+    "date": "2025-10-06T19:03:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 32,
+    "likes": 186,
+    "comments": 20,
+    "views": 2560,
+    "hashtags": [
+      "#music",
       "#study"
-    ]
+    ],
+    "mood": 4,
+    "productivity": 3
+  },
+  {
+    "id": "22",
+    "date": "2025-10-06T20:17:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 39,
+    "likes": 190,
+    "comments": 27,
+    "views": 2457,
+    "hashtags": [
+      "#fyp"
+    ],
+    "mood": 3,
+    "productivity": 4
+  },
+  {
+    "id": "23",
+    "date": "2025-10-06T21:16:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 42,
+    "likes": 478,
+    "comments": 55,
+    "views": 3486,
+    "hashtags": [
+      "#fashion"
+    ],
+    "mood": 4,
+    "productivity": 2
   },
   {
     "id": "25",
-    "date": "2025-10-08T22:21:00.000Z",
+    "date": "2025-10-07T15:21:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 16,
-    "likes": 131,
-    "comments": 13,
-    "views": 1472,
+    "durationMinutes": 34,
+    "likes": 392,
+    "comments": 35,
+    "views": 2856,
     "hashtags": [
-      "#fyp"
-    ]
+      "#fashion",
+      "#travel"
+    ],
+    "mood": 3,
+    "productivity": 4
   },
   {
-    "id": "28",
-    "date": "2025-10-09T18:28:00.000Z",
+    "id": "24",
+    "date": "2025-10-07T18:39:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 26,
-    "likes": 229,
-    "comments": 27,
-    "views": 2002,
-    "hashtags": []
-  },
-  {
-    "id": "30",
-    "date": "2025-10-09T20:37:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 29,
-    "likes": 156,
-    "comments": 26,
-    "views": 1885,
+    "durationMinutes": 33,
+    "likes": 232,
+    "comments": 46,
+    "views": 1848,
     "hashtags": [
-      "#fitness",
       "#music"
-    ]
+    ],
+    "mood": 2,
+    "productivity": 4
+  },
+  {
+    "id": "26",
+    "date": "2025-10-07T21:47:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 25,
+    "likes": 116,
+    "comments": 16,
+    "views": 1600,
+    "hashtags": [],
+    "mood": 5,
+    "productivity": 3
+  },
+  {
+    "id": "27",
+    "date": "2025-10-08T17:13:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 37,
+    "likes": 251,
+    "comments": 31,
+    "views": 2923,
+    "hashtags": [
+      "#music",
+      "#food",
+      "#makeup"
+    ],
+    "mood": 3,
+    "productivity": 5
   },
   {
     "id": "29",
-    "date": "2025-10-09T20:48:00.000Z",
+    "date": "2025-10-09T09:14:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 25,
-    "likes": 259,
-    "comments": 38,
-    "views": 2125,
+    "durationMinutes": 11,
+    "likes": 93,
+    "comments": 10,
+    "views": 1034,
+    "hashtags": [],
+    "mood": 5,
+    "productivity": 4
+  },
+  {
+    "id": "28",
+    "date": "2025-10-09T22:53:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 19,
+    "likes": 203,
+    "comments": 15,
+    "views": 1862,
     "hashtags": [
-      "#fashion",
-      "#tech",
+      "#coding",
+      "#ootd",
+      "#study"
+    ],
+    "mood": 5,
+    "productivity": 4
+  },
+  {
+    "id": "30",
+    "date": "2025-10-10T21:24:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 28,
+    "likes": 174,
+    "comments": 23,
+    "views": 2520,
+    "hashtags": [
       "#ootd"
-    ]
+    ],
+    "mood": 4,
+    "productivity": 3
   },
   {
     "id": "31",
-    "date": "2025-10-10T17:51:00.000Z",
+    "date": "2025-10-11T07:39:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 35,
-    "likes": 345,
-    "comments": 65,
-    "views": 3010,
+    "durationMinutes": 28,
+    "likes": 287,
+    "comments": 39,
+    "views": 2688,
     "hashtags": [
-      "#travel"
-    ]
-  },
-  {
-    "id": "32",
-    "date": "2025-10-11T10:40:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 24,
-    "likes": 136,
-    "comments": 8,
-    "views": 2040,
-    "hashtags": []
-  },
-  {
-    "id": "34",
-    "date": "2025-10-11T17:47:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 35,
-    "likes": 169,
-    "comments": 26,
-    "views": 1855,
-    "hashtags": []
+      "#food",
+      "#makeup",
+      "#ootd"
+    ],
+    "mood": 5,
+    "productivity": 4
   },
   {
     "id": "33",
-    "date": "2025-10-11T22:27:00.000Z",
+    "date": "2025-10-11T17:44:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 19,
-    "likes": 234,
-    "comments": 22,
-    "views": 1748,
+    "durationMinutes": 31,
+    "likes": 241,
+    "comments": 24,
+    "views": 2325,
     "hashtags": [
-      "#food"
-    ]
+      "#fyp",
+      "#tech",
+      "#makeup"
+    ],
+    "mood": 2,
+    "productivity": 5
+  },
+  {
+    "id": "32",
+    "date": "2025-10-11T20:02:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 32,
+    "likes": 360,
+    "comments": 22,
+    "views": 3040,
+    "hashtags": [
+      "#react",
+      "#fyp"
+    ],
+    "mood": 2,
+    "productivity": 5
+  },
+  {
+    "id": "34",
+    "date": "2025-10-12T07:30:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 17,
+    "likes": 77,
+    "comments": 7,
+    "views": 1071,
+    "hashtags": [],
+    "mood": 5,
+    "productivity": 4
   },
   {
     "id": "35",
-    "date": "2025-10-12T21:48:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 23,
-    "likes": 95,
-    "comments": 10,
-    "views": 1380,
-    "hashtags": []
-  },
-  {
-    "id": "37",
-    "date": "2025-10-13T17:12:00.000Z",
+    "date": "2025-10-12T07:38:00.000Z",
     "platform": "TikTok",
     "durationMinutes": 40,
-    "likes": 209,
-    "comments": 22,
-    "views": 2400,
-    "hashtags": [
-      "#coding",
-      "#food"
-    ]
+    "likes": 400,
+    "comments": 55,
+    "views": 3840,
+    "hashtags": [],
+    "mood": 2,
+    "productivity": 3
   },
   {
     "id": "36",
-    "date": "2025-10-13T17:44:00.000Z",
+    "date": "2025-10-13T10:35:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 29,
-    "likes": 189,
-    "comments": 25,
-    "views": 2117,
-    "hashtags": []
-  },
-  {
-    "id": "40",
-    "date": "2025-10-14T12:44:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 26,
-    "likes": 208,
-    "comments": 23,
-    "views": 2262,
-    "hashtags": []
+    "durationMinutes": 35,
+    "likes": 290,
+    "comments": 53,
+    "views": 2240,
+    "hashtags": [
+      "#food",
+      "#makeup"
+    ],
+    "mood": 4,
+    "productivity": 3
   },
   {
     "id": "38",
-    "date": "2025-10-14T20:39:00.000Z",
+    "date": "2025-10-13T13:24:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 31,
-    "likes": 163,
-    "comments": 16,
-    "views": 2449,
-    "hashtags": [
-      "#ootd"
-    ]
-  },
-  {
-    "id": "39",
-    "date": "2025-10-14T22:17:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 15,
-    "likes": 179,
-    "comments": 27,
-    "views": 1500,
-    "hashtags": [
-      "#music",
-      "#food"
-    ]
-  },
-  {
-    "id": "43",
-    "date": "2025-10-15T09:16:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 25,
-    "likes": 178,
-    "comments": 21,
-    "views": 2000,
-    "hashtags": [
-      "#music"
-    ]
-  },
-  {
-    "id": "42",
-    "date": "2025-10-15T14:55:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 21,
-    "likes": 141,
+    "durationMinutes": 33,
+    "likes": 161,
     "comments": 13,
-    "views": 1050,
-    "hashtags": []
-  },
-  {
-    "id": "41",
-    "date": "2025-10-15T20:31:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 43,
-    "likes": 452,
-    "comments": 31,
-    "views": 3311,
-    "hashtags": [
-      "#travel"
-    ]
-  },
-  {
-    "id": "45",
-    "date": "2025-10-16T08:48:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 25,
-    "likes": 214,
-    "comments": 34,
-    "views": 1925,
+    "views": 1980,
     "hashtags": [
       "#travel",
       "#food",
       "#fyp"
-    ]
+    ],
+    "mood": 4,
+    "productivity": 3
   },
   {
-    "id": "46",
-    "date": "2025-10-16T10:31:00.000Z",
+    "id": "37",
+    "date": "2025-10-13T22:11:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 42,
-    "likes": 208,
-    "comments": 39,
-    "views": 3234,
+    "durationMinutes": 31,
+    "likes": 343,
+    "comments": 32,
+    "views": 3069,
     "hashtags": [
-      "#music",
-      "#fashion",
+      "#ootd",
+      "#tech",
       "#makeup"
-    ]
+    ],
+    "mood": 4,
+    "productivity": 5
+  },
+  {
+    "id": "39",
+    "date": "2025-10-14T19:40:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 22,
+    "likes": 230,
+    "comments": 22,
+    "views": 1936,
+    "hashtags": [
+      "#ootd",
+      "#coding"
+    ],
+    "mood": 4,
+    "productivity": 3
+  },
+  {
+    "id": "40",
+    "date": "2025-10-14T20:36:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 35,
+    "likes": 316,
+    "comments": 42,
+    "views": 2450,
+    "hashtags": [
+      "#music"
+    ],
+    "mood": 3,
+    "productivity": 3
+  },
+  {
+    "id": "41",
+    "date": "2025-10-14T22:18:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 32,
+    "likes": 239,
+    "comments": 41,
+    "views": 1920,
+    "hashtags": [],
+    "mood": 3,
+    "productivity": 3
+  },
+  {
+    "id": "43",
+    "date": "2025-10-15T07:36:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 22,
+    "likes": 229,
+    "comments": 21,
+    "views": 2156,
+    "hashtags": [
+      "#coding",
+      "#study",
+      "#fitness"
+    ],
+    "mood": 3,
+    "productivity": 3
+  },
+  {
+    "id": "42",
+    "date": "2025-10-15T21:01:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 22,
+    "likes": 261,
+    "comments": 24,
+    "views": 1914,
+    "hashtags": [
+      "#fashion",
+      "#tech"
+    ],
+    "mood": 3,
+    "productivity": 5
   },
   {
     "id": "44",
-    "date": "2025-10-16T20:10:00.000Z",
+    "date": "2025-10-16T08:20:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 15,
-    "likes": 110,
-    "comments": 12,
-    "views": 1350,
+    "durationMinutes": 30,
+    "likes": 215,
+    "comments": 17,
+    "views": 2610,
     "hashtags": [
-      "#fyp",
-      "#react"
-    ]
+      "#fitness",
+      "#ootd"
+    ],
+    "mood": 2,
+    "productivity": 4
+  },
+  {
+    "id": "46",
+    "date": "2025-10-17T18:13:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 23,
+    "likes": 123,
+    "comments": 13,
+    "views": 1817,
+    "hashtags": [],
+    "mood": 5,
+    "productivity": 3
+  },
+  {
+    "id": "45",
+    "date": "2025-10-17T19:17:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 43,
+    "likes": 379,
+    "comments": 43,
+    "views": 4257,
+    "hashtags": [
+      "#tech"
+    ],
+    "mood": 4,
+    "productivity": 2
   },
   {
     "id": "47",
-    "date": "2025-10-17T18:57:00.000Z",
+    "date": "2025-10-17T21:40:00.000Z",
     "platform": "TikTok",
     "durationMinutes": 21,
-    "likes": 112,
-    "comments": 20,
-    "views": 1260,
+    "likes": 139,
+    "comments": 27,
+    "views": 1701,
     "hashtags": [
-      "#ootd",
-      "#fashion"
-    ]
-  },
-  {
-    "id": "48",
-    "date": "2025-10-18T18:52:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 32,
-    "likes": 255,
-    "comments": 14,
-    "views": 2304,
-    "hashtags": [
-      "#fitness",
-      "#music"
-    ]
-  },
-  {
-    "id": "50",
-    "date": "2025-10-19T08:29:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 30,
-    "likes": 211,
-    "comments": 29,
-    "views": 2400,
-    "hashtags": []
+      "#fitness"
+    ],
+    "mood": 5,
+    "productivity": 3
   },
   {
     "id": "49",
-    "date": "2025-10-19T21:21:00.000Z",
+    "date": "2025-10-18T11:23:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 36,
-    "likes": 206,
-    "comments": 22,
-    "views": 2520,
+    "durationMinutes": 30,
+    "likes": 129,
+    "comments": 19,
+    "views": 2130,
     "hashtags": [
       "#fitness"
-    ]
+    ],
+    "mood": 2,
+    "productivity": 3
+  },
+  {
+    "id": "48",
+    "date": "2025-10-18T20:38:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 29,
+    "likes": 121,
+    "comments": 10,
+    "views": 1682,
+    "hashtags": [
+      "#tech",
+      "#fitness"
+    ],
+    "mood": 4,
+    "productivity": 4
+  },
+  {
+    "id": "50",
+    "date": "2025-10-19T09:23:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 40,
+    "likes": 493,
+    "comments": 86,
+    "views": 3520,
+    "hashtags": [
+      "#music"
+    ],
+    "mood": 3,
+    "productivity": 2
   },
   {
     "id": "51",
-    "date": "2025-10-20T18:17:00.000Z",
+    "date": "2025-10-20T20:01:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 33,
-    "likes": 165,
-    "comments": 16,
-    "views": 1980,
+    "durationMinutes": 34,
+    "likes": 139,
+    "comments": 21,
+    "views": 2278,
     "hashtags": [
       "#react"
-    ]
+    ],
+    "mood": 4,
+    "productivity": 4
   },
   {
     "id": "52",
-    "date": "2025-10-20T19:12:00.000Z",
+    "date": "2025-10-21T09:26:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 17,
-    "likes": 119,
-    "comments": 20,
-    "views": 1156,
-    "hashtags": []
+    "durationMinutes": 31,
+    "likes": 229,
+    "comments": 43,
+    "views": 2790,
+    "hashtags": [
+      "#travel",
+      "#food",
+      "#study"
+    ],
+    "mood": 3,
+    "productivity": 4
   },
   {
     "id": "53",
-    "date": "2025-10-20T22:23:00.000Z",
+    "date": "2025-10-21T17:26:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 17,
-    "likes": 175,
-    "comments": 13,
-    "views": 1666,
-    "hashtags": []
-  },
-  {
-    "id": "55",
-    "date": "2025-10-21T09:51:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 21,
-    "likes": 133,
-    "comments": 13,
-    "views": 1449,
-    "hashtags": []
+    "durationMinutes": 15,
+    "likes": 74,
+    "comments": 11,
+    "views": 795,
+    "hashtags": [],
+    "mood": 5,
+    "productivity": 5
   },
   {
     "id": "54",
-    "date": "2025-10-21T17:59:00.000Z",
+    "date": "2025-10-21T18:21:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 42,
-    "likes": 407,
-    "comments": 54,
-    "views": 2982,
+    "durationMinutes": 40,
+    "likes": 180,
+    "comments": 27,
+    "views": 2840,
+    "hashtags": [],
+    "mood": 2,
+    "productivity": 2
+  },
+  {
+    "id": "55",
+    "date": "2025-10-22T20:01:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 25,
+    "likes": 130,
+    "comments": 18,
+    "views": 1750,
     "hashtags": [
+      "#fitness",
       "#fashion"
-    ]
+    ],
+    "mood": 3,
+    "productivity": 3
   },
   {
     "id": "56",
-    "date": "2025-10-22T18:21:00.000Z",
+    "date": "2025-10-22T22:22:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 20,
-    "likes": 106,
-    "comments": 21,
-    "views": 1200,
+    "durationMinutes": 23,
+    "likes": 297,
+    "comments": 23,
+    "views": 2162,
     "hashtags": [
-      "#study",
       "#fashion",
-      "#travel"
-    ]
-  },
-  {
-    "id": "58",
-    "date": "2025-10-23T12:43:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 33,
-    "likes": 389,
-    "comments": 77,
-    "views": 2838,
-    "hashtags": [
-      "#travel",
-      "#fashion",
-      "#makeup"
-    ]
+      "#react"
+    ],
+    "mood": 4,
+    "productivity": 5
   },
   {
     "id": "57",
-    "date": "2025-10-23T18:54:00.000Z",
+    "date": "2025-10-23T12:08:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 12,
-    "likes": 69,
-    "comments": 11,
-    "views": 900,
-    "hashtags": [
-      "#ootd"
-    ]
-  },
-  {
-    "id": "60",
-    "date": "2025-10-24T17:56:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 34,
-    "likes": 403,
-    "comments": 44,
-    "views": 3366,
-    "hashtags": [
-      "#travel",
-      "#fyp"
-    ]
+    "durationMinutes": 20,
+    "likes": 150,
+    "comments": 12,
+    "views": 1540,
+    "hashtags": [],
+    "mood": 3,
+    "productivity": 4
   },
   {
     "id": "59",
-    "date": "2025-10-24T20:20:00.000Z",
+    "date": "2025-10-24T19:15:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 18,
-    "likes": 89,
-    "comments": 12,
-    "views": 900,
-    "hashtags": []
+    "durationMinutes": 39,
+    "likes": 389,
+    "comments": 33,
+    "views": 3744,
+    "hashtags": [
+      "#fashion",
+      "#tech"
+    ],
+    "mood": 2,
+    "productivity": 3
+  },
+  {
+    "id": "58",
+    "date": "2025-10-24T20:07:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 36,
+    "likes": 235,
+    "comments": 46,
+    "views": 2988,
+    "hashtags": [],
+    "mood": 3,
+    "productivity": 4
+  },
+  {
+    "id": "60",
+    "date": "2025-10-25T19:54:00.000Z",
+    "platform": "TikTok",
+    "durationMinutes": 30,
+    "likes": 188,
+    "comments": 14,
+    "views": 1530,
+    "hashtags": [],
+    "mood": 4,
+    "productivity": 4
   },
   {
     "id": "61",
-    "date": "2025-10-25T17:56:00.000Z",
+    "date": "2025-10-26T17:56:00.000Z",
     "platform": "TikTok",
-    "durationMinutes": 17,
-    "likes": 83,
-    "comments": 8,
-    "views": 1122,
+    "durationMinutes": 13,
+    "likes": 70,
+    "comments": 13,
+    "views": 910,
     "hashtags": [
-      "#coding",
-      "#fitness",
-      "#travel"
-    ]
-  },
-  {
-    "id": "62",
-    "date": "2025-10-25T18:33:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 41,
-    "likes": 160,
-    "comments": 24,
-    "views": 2050,
-    "hashtags": [
-      "#study"
-    ]
-  },
-  {
-    "id": "63",
-    "date": "2025-10-26T07:14:00.000Z",
-    "platform": "TikTok",
-    "durationMinutes": 15,
-    "likes": 135,
-    "comments": 16,
-    "views": 1395,
-    "hashtags": [
-      "#travel",
-      "#fyp",
-      "#fitness"
-    ]
+      "#food",
+      "#tech"
+    ],
+    "mood": 4,
+    "productivity": 3
   }
 ]

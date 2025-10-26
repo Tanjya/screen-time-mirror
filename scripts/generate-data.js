@@ -62,6 +62,12 @@ for (let day = DAYS; day >= 0; day--){
     const hashtags = pickMany(TAGS, randInt(0, 3));
     const platform = "TikTok";
 
+    // Mood (1–5): longer use = slightly worse mood
+    const mood = Math.max(1, Math.min(5, 5 - Math.round(durationMinutes / 20) + randInt(-1, 1)));
+
+    // Productivity (1–5): inverse of duration, biased lower on long usage days
+    const productivity = Math.max(1, Math.min(5, 5 - Math.round(durationMinutes / 25) + randInt(-1, 1)));
+
     rows.push({
       id: String(id++),
       date: isoDateFromNow(day, hour, minute),
@@ -70,8 +76,11 @@ for (let day = DAYS; day >= 0; day--){
       likes,
       comments,
       views,
-      hashtags
+      hashtags,
+      mood,
+      productivity
     });
+
   }
 }
 
