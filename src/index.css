@@ -1,3 +1,9 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', system-ui, sans-serif;
+  @apply bg-gradient-to-br from-neutral-100 via-neutral-50 to-neutral-200 text-neutral-900;
+}
